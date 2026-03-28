@@ -1,0 +1,3285 @@
+=== box side 1 Å -> box_size_outputs/box_1A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+1.0
+box_size_outputs
+0.5
+200
+box_size_outputs/box_1A.dat
+file8
+1.0
+-50.0
+49.0
+199
+--- box_side=1.0 A  frames=200  x-bins=199 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/199  x_center=-49.50
+[##............................]   5.0%  bin 10/199  x_center=-45.00
+[###...........................]  10.1%  bin 20/199  x_center=-40.00
+[#####.........................]  15.1%  bin 30/199  x_center=-35.00
+[######........................]  20.1%  bin 40/199  x_center=-30.00
+[########......................]  25.1%  bin 50/199  x_center=-25.00
+[#########.....................]  30.2%  bin 60/199  x_center=-20.00
+[###########...................]  35.2%  bin 70/199  x_center=-15.00
+[############..................]  40.2%  bin 80/199  x_center=-10.00
+[##############................]  45.2%  bin 90/199  x_center=-5.00
+[###############...............]  50.3%  bin 100/199  x_center=0.00
+[#################.............]  55.3%  bin 110/199  x_center=5.00
+[##################............]  60.3%  bin 120/199  x_center=10.00
+[####################..........]  65.3%  bin 130/199  x_center=15.00
+[#####################.........]  70.4%  bin 140/199  x_center=20.00
+[#######################.......]  75.4%  bin 150/199  x_center=25.00
+[########################......]  80.4%  bin 160/199  x_center=30.00
+[##########################....]  85.4%  bin 170/199  x_center=35.00
+[###########################...]  90.5%  bin 180/199  x_center=40.00
+[#############################.]  95.5%  bin 190/199  x_center=45.00
+[##############################] 100.0%  bin 199/199  x_center=49.50
+
+Done! Output written to box_size_outputs/box_1A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 2 Å -> box_size_outputs/box_2A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+2.0
+box_size_outputs
+1.0
+200
+box_size_outputs/box_2A.dat
+file8
+8.0
+-50.0
+48.0
+197
+--- box_side=2.0 A  frames=200  x-bins=197 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/197  x_center=-49.00
+[##............................]   5.1%  bin 10/197  x_center=-44.50
+[###...........................]  10.2%  bin 20/197  x_center=-39.50
+[#####.........................]  15.2%  bin 30/197  x_center=-34.50
+[######........................]  20.3%  bin 40/197  x_center=-29.50
+[########......................]  25.4%  bin 50/197  x_center=-24.50
+[#########.....................]  30.5%  bin 60/197  x_center=-19.50
+[###########...................]  35.5%  bin 70/197  x_center=-14.50
+[############..................]  40.6%  bin 80/197  x_center=-9.50
+[##############................]  45.7%  bin 90/197  x_center=-4.50
+[###############...............]  50.8%  bin 100/197  x_center=0.50
+[#################.............]  55.8%  bin 110/197  x_center=5.50
+[##################............]  60.9%  bin 120/197  x_center=10.50
+[####################..........]  66.0%  bin 130/197  x_center=15.50
+[#####################.........]  71.1%  bin 140/197  x_center=20.50
+[#######################.......]  76.1%  bin 150/197  x_center=25.50
+[########################......]  81.2%  bin 160/197  x_center=30.50
+[##########################....]  86.3%  bin 170/197  x_center=35.50
+[###########################...]  91.4%  bin 180/197  x_center=40.50
+[#############################.]  96.4%  bin 190/197  x_center=45.50
+[##############################] 100.0%  bin 197/197  x_center=49.00
+
+Done! Output written to box_size_outputs/box_2A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 3 Å -> box_size_outputs/box_3A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+3.0
+box_size_outputs
+1.5
+200
+box_size_outputs/box_3A.dat
+file8
+27.0
+-50.0
+47.0
+195
+--- box_side=3.0 A  frames=200  x-bins=195 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/195  x_center=-48.50
+[##............................]   5.1%  bin 10/195  x_center=-44.00
+[###...........................]  10.3%  bin 20/195  x_center=-39.00
+[#####.........................]  15.4%  bin 30/195  x_center=-34.00
+[######........................]  20.5%  bin 40/195  x_center=-29.00
+[########......................]  25.6%  bin 50/195  x_center=-24.00
+[#########.....................]  30.8%  bin 60/195  x_center=-19.00
+[###########...................]  35.9%  bin 70/195  x_center=-14.00
+[############..................]  41.0%  bin 80/195  x_center=-9.00
+[##############................]  46.2%  bin 90/195  x_center=-4.00
+[###############...............]  51.3%  bin 100/195  x_center=1.00
+[#################.............]  56.4%  bin 110/195  x_center=6.00
+[##################............]  61.5%  bin 120/195  x_center=11.00
+[####################..........]  66.7%  bin 130/195  x_center=16.00
+[######################........]  71.8%  bin 140/195  x_center=21.00
+[#######################.......]  76.9%  bin 150/195  x_center=26.00
+[#########################.....]  82.1%  bin 160/195  x_center=31.00
+[##########################....]  87.2%  bin 170/195  x_center=36.00
+[############################..]  92.3%  bin 180/195  x_center=41.00
+[#############################.]  97.4%  bin 190/195  x_center=46.00
+[##############################] 100.0%  bin 195/195  x_center=48.50
+
+Done! Output written to box_size_outputs/box_3A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 4 Å -> box_size_outputs/box_4A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+4.0
+box_size_outputs
+2.0
+200
+box_size_outputs/box_4A.dat
+file8
+64.0
+-50.0
+46.0
+193
+--- box_side=4.0 A  frames=200  x-bins=193 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/193  x_center=-48.00
+[##............................]   5.2%  bin 10/193  x_center=-43.50
+[###...........................]  10.4%  bin 20/193  x_center=-38.50
+[#####.........................]  15.5%  bin 30/193  x_center=-33.50
+[######........................]  20.7%  bin 40/193  x_center=-28.50
+[########......................]  25.9%  bin 50/193  x_center=-23.50
+[#########.....................]  31.1%  bin 60/193  x_center=-18.50
+[###########...................]  36.3%  bin 70/193  x_center=-13.50
+[############..................]  41.5%  bin 80/193  x_center=-8.50
+[##############................]  46.6%  bin 90/193  x_center=-3.50
+[################..............]  51.8%  bin 100/193  x_center=1.50
+[#################.............]  57.0%  bin 110/193  x_center=6.50
+[###################...........]  62.2%  bin 120/193  x_center=11.50
+[####################..........]  67.4%  bin 130/193  x_center=16.50
+[######################........]  72.5%  bin 140/193  x_center=21.50
+[#######################.......]  77.7%  bin 150/193  x_center=26.50
+[#########################.....]  82.9%  bin 160/193  x_center=31.50
+[##########################....]  88.1%  bin 170/193  x_center=36.50
+[############################..]  93.3%  bin 180/193  x_center=41.50
+[##############################]  98.4%  bin 190/193  x_center=46.50
+[##############################] 100.0%  bin 193/193  x_center=48.00
+
+Done! Output written to box_size_outputs/box_4A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 5 Å -> box_size_outputs/box_5A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+5.0
+box_size_outputs
+2.5
+200
+box_size_outputs/box_5A.dat
+file8
+125.0
+-50.0
+45.0
+191
+--- box_side=5.0 A  frames=200  x-bins=191 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/191  x_center=-47.50
+[##............................]   5.2%  bin 10/191  x_center=-43.00
+[###...........................]  10.5%  bin 20/191  x_center=-38.00
+[#####.........................]  15.7%  bin 30/191  x_center=-33.00
+[######........................]  20.9%  bin 40/191  x_center=-28.00
+[########......................]  26.2%  bin 50/191  x_center=-23.00
+[#########.....................]  31.4%  bin 60/191  x_center=-18.00
+[###########...................]  36.6%  bin 70/191  x_center=-13.00
+[#############.................]  41.9%  bin 80/191  x_center=-8.00
+[##############................]  47.1%  bin 90/191  x_center=-3.00
+[################..............]  52.4%  bin 100/191  x_center=2.00
+[#################.............]  57.6%  bin 110/191  x_center=7.00
+[###################...........]  62.8%  bin 120/191  x_center=12.00
+[####################..........]  68.1%  bin 130/191  x_center=17.00
+[######################........]  73.3%  bin 140/191  x_center=22.00
+[########################......]  78.5%  bin 150/191  x_center=27.00
+[#########################.....]  83.8%  bin 160/191  x_center=32.00
+[###########################...]  89.0%  bin 170/191  x_center=37.00
+[############################..]  94.2%  bin 180/191  x_center=42.00
+[##############################]  99.5%  bin 190/191  x_center=47.00
+[##############################] 100.0%  bin 191/191  x_center=47.50
+
+Done! Output written to box_size_outputs/box_5A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 6 Å -> box_size_outputs/box_6A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+6.0
+box_size_outputs
+3.0
+200
+box_size_outputs/box_6A.dat
+file8
+216.0
+-50.0
+44.0
+189
+--- box_side=6.0 A  frames=200  x-bins=189 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/189  x_center=-47.00
+[##............................]   5.3%  bin 10/189  x_center=-42.50
+[###...........................]  10.6%  bin 20/189  x_center=-37.50
+[#####.........................]  15.9%  bin 30/189  x_center=-32.50
+[######........................]  21.2%  bin 40/189  x_center=-27.50
+[########......................]  26.5%  bin 50/189  x_center=-22.50
+[##########....................]  31.7%  bin 60/189  x_center=-17.50
+[###########...................]  37.0%  bin 70/189  x_center=-12.50
+[#############.................]  42.3%  bin 80/189  x_center=-7.50
+[##############................]  47.6%  bin 90/189  x_center=-2.50
+[################..............]  52.9%  bin 100/189  x_center=2.50
+[#################.............]  58.2%  bin 110/189  x_center=7.50
+[###################...........]  63.5%  bin 120/189  x_center=12.50
+[#####################.........]  68.8%  bin 130/189  x_center=17.50
+[######################........]  74.1%  bin 140/189  x_center=22.50
+[########################......]  79.4%  bin 150/189  x_center=27.50
+[#########################.....]  84.7%  bin 160/189  x_center=32.50
+[###########################...]  89.9%  bin 170/189  x_center=37.50
+[#############################.]  95.2%  bin 180/189  x_center=42.50
+[##############################] 100.0%  bin 189/189  x_center=47.00
+
+Done! Output written to box_size_outputs/box_6A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 7 Å -> box_size_outputs/box_7A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+7.0
+box_size_outputs
+3.5
+200
+box_size_outputs/box_7A.dat
+file8
+343.0
+-50.0
+43.0
+187
+--- box_side=7.0 A  frames=200  x-bins=187 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/187  x_center=-46.50
+[##............................]   5.3%  bin 10/187  x_center=-42.00
+[###...........................]  10.7%  bin 20/187  x_center=-37.00
+[#####.........................]  16.0%  bin 30/187  x_center=-32.00
+[######........................]  21.4%  bin 40/187  x_center=-27.00
+[########......................]  26.7%  bin 50/187  x_center=-22.00
+[##########....................]  32.1%  bin 60/187  x_center=-17.00
+[###########...................]  37.4%  bin 70/187  x_center=-12.00
+[#############.................]  42.8%  bin 80/187  x_center=-7.00
+[##############................]  48.1%  bin 90/187  x_center=-2.00
+[################..............]  53.5%  bin 100/187  x_center=3.00
+[##################............]  58.8%  bin 110/187  x_center=8.00
+[###################...........]  64.2%  bin 120/187  x_center=13.00
+[#####################.........]  69.5%  bin 130/187  x_center=18.00
+[######################........]  74.9%  bin 140/187  x_center=23.00
+[########################......]  80.2%  bin 150/187  x_center=28.00
+[##########################....]  85.6%  bin 160/187  x_center=33.00
+[###########################...]  90.9%  bin 170/187  x_center=38.00
+[#############################.]  96.3%  bin 180/187  x_center=43.00
+[##############################] 100.0%  bin 187/187  x_center=46.50
+
+Done! Output written to box_size_outputs/box_7A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 8 Å -> box_size_outputs/box_8A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+8.0
+box_size_outputs
+4.0
+200
+box_size_outputs/box_8A.dat
+file8
+512.0
+-50.0
+42.0
+185
+--- box_side=8.0 A  frames=200  x-bins=185 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/185  x_center=-46.00
+[##............................]   5.4%  bin 10/185  x_center=-41.50
+[###...........................]  10.8%  bin 20/185  x_center=-36.50
+[#####.........................]  16.2%  bin 30/185  x_center=-31.50
+[######........................]  21.6%  bin 40/185  x_center=-26.50
+[########......................]  27.0%  bin 50/185  x_center=-21.50
+[##########....................]  32.4%  bin 60/185  x_center=-16.50
+[###########...................]  37.8%  bin 70/185  x_center=-11.50
+[#############.................]  43.2%  bin 80/185  x_center=-6.50
+[###############...............]  48.6%  bin 90/185  x_center=-1.50
+[################..............]  54.1%  bin 100/185  x_center=3.50
+[##################............]  59.5%  bin 110/185  x_center=8.50
+[###################...........]  64.9%  bin 120/185  x_center=13.50
+[#####################.........]  70.3%  bin 130/185  x_center=18.50
+[#######################.......]  75.7%  bin 140/185  x_center=23.50
+[########################......]  81.1%  bin 150/185  x_center=28.50
+[##########################....]  86.5%  bin 160/185  x_center=33.50
+[############################..]  91.9%  bin 170/185  x_center=38.50
+[#############################.]  97.3%  bin 180/185  x_center=43.50
+[##############################] 100.0%  bin 185/185  x_center=46.00
+
+Done! Output written to box_size_outputs/box_8A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 9 Å -> box_size_outputs/box_9A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+9.0
+box_size_outputs
+4.5
+200
+box_size_outputs/box_9A.dat
+file8
+729.0
+-50.0
+41.0
+183
+--- box_side=9.0 A  frames=200  x-bins=183 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.5%  bin 1/183  x_center=-45.50
+[##............................]   5.5%  bin 10/183  x_center=-41.00
+[###...........................]  10.9%  bin 20/183  x_center=-36.00
+[#####.........................]  16.4%  bin 30/183  x_center=-31.00
+[#######.......................]  21.9%  bin 40/183  x_center=-26.00
+[########......................]  27.3%  bin 50/183  x_center=-21.00
+[##########....................]  32.8%  bin 60/183  x_center=-16.00
+[###########...................]  38.3%  bin 70/183  x_center=-11.00
+[#############.................]  43.7%  bin 80/183  x_center=-6.00
+[###############...............]  49.2%  bin 90/183  x_center=-1.00
+[################..............]  54.6%  bin 100/183  x_center=4.00
+[##################............]  60.1%  bin 110/183  x_center=9.00
+[####################..........]  65.6%  bin 120/183  x_center=14.00
+[#####################.........]  71.0%  bin 130/183  x_center=19.00
+[#######################.......]  76.5%  bin 140/183  x_center=24.00
+[#########################.....]  82.0%  bin 150/183  x_center=29.00
+[##########################....]  87.4%  bin 160/183  x_center=34.00
+[############################..]  92.9%  bin 170/183  x_center=39.00
+[##############################]  98.4%  bin 180/183  x_center=44.00
+[##############################] 100.0%  bin 183/183  x_center=45.50
+
+Done! Output written to box_size_outputs/box_9A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 10 Å -> box_size_outputs/box_10A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+10.0
+box_size_outputs
+5.0
+200
+box_size_outputs/box_10A.dat
+file8
+1000.0
+-50.0
+40.0
+181
+--- box_side=10.0 A  frames=200  x-bins=181 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/181  x_center=-45.00
+[##............................]   5.5%  bin 10/181  x_center=-40.50
+[###...........................]  11.0%  bin 20/181  x_center=-35.50
+[#####.........................]  16.6%  bin 30/181  x_center=-30.50
+[#######.......................]  22.1%  bin 40/181  x_center=-25.50
+[########......................]  27.6%  bin 50/181  x_center=-20.50
+[##########....................]  33.1%  bin 60/181  x_center=-15.50
+[############..................]  38.7%  bin 70/181  x_center=-10.50
+[#############.................]  44.2%  bin 80/181  x_center=-5.50
+[###############...............]  49.7%  bin 90/181  x_center=-0.50
+[#################.............]  55.2%  bin 100/181  x_center=4.50
+[##################............]  60.8%  bin 110/181  x_center=9.50
+[####################..........]  66.3%  bin 120/181  x_center=14.50
+[######################........]  71.8%  bin 130/181  x_center=19.50
+[#######################.......]  77.3%  bin 140/181  x_center=24.50
+[#########################.....]  82.9%  bin 150/181  x_center=29.50
+[###########################...]  88.4%  bin 160/181  x_center=34.50
+[############################..]  93.9%  bin 170/181  x_center=39.50
+[##############################]  99.4%  bin 180/181  x_center=44.50
+[##############################] 100.0%  bin 181/181  x_center=45.00
+
+Done! Output written to box_size_outputs/box_10A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 11 Å -> box_size_outputs/box_11A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+11.0
+box_size_outputs
+5.5
+200
+box_size_outputs/box_11A.dat
+file8
+1331.0
+-50.0
+39.0
+179
+--- box_side=11.0 A  frames=200  x-bins=179 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/179  x_center=-44.50
+[##............................]   5.0%  bin 9/179  x_center=-40.50
+[###...........................]  10.1%  bin 18/179  x_center=-36.00
+[#####.........................]  15.1%  bin 27/179  x_center=-31.50
+[######........................]  20.1%  bin 36/179  x_center=-27.00
+[########......................]  25.1%  bin 45/179  x_center=-22.50
+[#########.....................]  30.2%  bin 54/179  x_center=-18.00
+[###########...................]  35.2%  bin 63/179  x_center=-13.50
+[############..................]  40.2%  bin 72/179  x_center=-9.00
+[##############................]  45.3%  bin 81/179  x_center=-4.50
+[###############...............]  50.3%  bin 90/179  x_center=0.00
+[#################.............]  55.3%  bin 99/179  x_center=4.50
+[##################............]  60.3%  bin 108/179  x_center=9.00
+[####################..........]  65.4%  bin 117/179  x_center=13.50
+[#####################.........]  70.4%  bin 126/179  x_center=18.00
+[#######################.......]  75.4%  bin 135/179  x_center=22.50
+[########################......]  80.4%  bin 144/179  x_center=27.00
+[##########################....]  85.5%  bin 153/179  x_center=31.50
+[###########################...]  90.5%  bin 162/179  x_center=36.00
+[#############################.]  95.5%  bin 171/179  x_center=40.50
+[##############################] 100.0%  bin 179/179  x_center=44.50
+
+Done! Output written to box_size_outputs/box_11A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 12 Å -> box_size_outputs/box_12A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+12.0
+box_size_outputs
+6.0
+200
+box_size_outputs/box_12A.dat
+file8
+1728.0
+-50.0
+38.0
+177
+--- box_side=12.0 A  frames=200  x-bins=177 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/177  x_center=-44.00
+[##............................]   5.1%  bin 9/177  x_center=-40.00
+[###...........................]  10.2%  bin 18/177  x_center=-35.50
+[#####.........................]  15.3%  bin 27/177  x_center=-31.00
+[######........................]  20.3%  bin 36/177  x_center=-26.50
+[########......................]  25.4%  bin 45/177  x_center=-22.00
+[#########.....................]  30.5%  bin 54/177  x_center=-17.50
+[###########...................]  35.6%  bin 63/177  x_center=-13.00
+[############..................]  40.7%  bin 72/177  x_center=-8.50
+[##############................]  45.8%  bin 81/177  x_center=-4.00
+[###############...............]  50.8%  bin 90/177  x_center=0.50
+[#################.............]  55.9%  bin 99/177  x_center=5.00
+[##################............]  61.0%  bin 108/177  x_center=9.50
+[####################..........]  66.1%  bin 117/177  x_center=14.00
+[#####################.........]  71.2%  bin 126/177  x_center=18.50
+[#######################.......]  76.3%  bin 135/177  x_center=23.00
+[########################......]  81.4%  bin 144/177  x_center=27.50
+[##########################....]  86.4%  bin 153/177  x_center=32.00
+[###########################...]  91.5%  bin 162/177  x_center=36.50
+[#############################.]  96.6%  bin 171/177  x_center=41.00
+[##############################] 100.0%  bin 177/177  x_center=44.00
+
+Done! Output written to box_size_outputs/box_12A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 13 Å -> box_size_outputs/box_13A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+13.0
+box_size_outputs
+6.5
+200
+box_size_outputs/box_13A.dat
+file8
+2197.0
+-50.0
+37.0
+175
+--- box_side=13.0 A  frames=200  x-bins=175 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/175  x_center=-43.50
+[##............................]   5.1%  bin 9/175  x_center=-39.50
+[###...........................]  10.3%  bin 18/175  x_center=-35.00
+[#####.........................]  15.4%  bin 27/175  x_center=-30.50
+[######........................]  20.6%  bin 36/175  x_center=-26.00
+[########......................]  25.7%  bin 45/175  x_center=-21.50
+[#########.....................]  30.9%  bin 54/175  x_center=-17.00
+[###########...................]  36.0%  bin 63/175  x_center=-12.50
+[############..................]  41.1%  bin 72/175  x_center=-8.00
+[##############................]  46.3%  bin 81/175  x_center=-3.50
+[###############...............]  51.4%  bin 90/175  x_center=1.00
+[#################.............]  56.6%  bin 99/175  x_center=5.50
+[###################...........]  61.7%  bin 108/175  x_center=10.00
+[####################..........]  66.9%  bin 117/175  x_center=14.50
+[######################........]  72.0%  bin 126/175  x_center=19.00
+[#######################.......]  77.1%  bin 135/175  x_center=23.50
+[#########################.....]  82.3%  bin 144/175  x_center=28.00
+[##########################....]  87.4%  bin 153/175  x_center=32.50
+[############################..]  92.6%  bin 162/175  x_center=37.00
+[#############################.]  97.7%  bin 171/175  x_center=41.50
+[##############################] 100.0%  bin 175/175  x_center=43.50
+
+Done! Output written to box_size_outputs/box_13A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 14 Å -> box_size_outputs/box_14A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+14.0
+box_size_outputs
+7.0
+200
+box_size_outputs/box_14A.dat
+file8
+2744.0
+-50.0
+36.0
+173
+--- box_side=14.0 A  frames=200  x-bins=173 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/173  x_center=-43.00
+[##............................]   5.2%  bin 9/173  x_center=-39.00
+[###...........................]  10.4%  bin 18/173  x_center=-34.50
+[#####.........................]  15.6%  bin 27/173  x_center=-30.00
+[######........................]  20.8%  bin 36/173  x_center=-25.50
+[########......................]  26.0%  bin 45/173  x_center=-21.00
+[#########.....................]  31.2%  bin 54/173  x_center=-16.50
+[###########...................]  36.4%  bin 63/173  x_center=-12.00
+[############..................]  41.6%  bin 72/173  x_center=-7.50
+[##############................]  46.8%  bin 81/173  x_center=-3.00
+[################..............]  52.0%  bin 90/173  x_center=1.50
+[#################.............]  57.2%  bin 99/173  x_center=6.00
+[###################...........]  62.4%  bin 108/173  x_center=10.50
+[####################..........]  67.6%  bin 117/173  x_center=15.00
+[######################........]  72.8%  bin 126/173  x_center=19.50
+[#######################.......]  78.0%  bin 135/173  x_center=24.00
+[#########################.....]  83.2%  bin 144/173  x_center=28.50
+[###########################...]  88.4%  bin 153/173  x_center=33.00
+[############################..]  93.6%  bin 162/173  x_center=37.50
+[##############################]  98.8%  bin 171/173  x_center=42.00
+[##############################] 100.0%  bin 173/173  x_center=43.00
+
+Done! Output written to box_size_outputs/box_14A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 15 Å -> box_size_outputs/box_15A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+15.0
+box_size_outputs
+7.5
+200
+box_size_outputs/box_15A.dat
+file8
+3375.0
+-50.0
+35.0
+171
+--- box_side=15.0 A  frames=200  x-bins=171 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/171  x_center=-42.50
+[##............................]   5.3%  bin 9/171  x_center=-38.50
+[###...........................]  10.5%  bin 18/171  x_center=-34.00
+[#####.........................]  15.8%  bin 27/171  x_center=-29.50
+[######........................]  21.1%  bin 36/171  x_center=-25.00
+[########......................]  26.3%  bin 45/171  x_center=-20.50
+[#########.....................]  31.6%  bin 54/171  x_center=-16.00
+[###########...................]  36.8%  bin 63/171  x_center=-11.50
+[#############.................]  42.1%  bin 72/171  x_center=-7.00
+[##############................]  47.4%  bin 81/171  x_center=-2.50
+[################..............]  52.6%  bin 90/171  x_center=2.00
+[#################.............]  57.9%  bin 99/171  x_center=6.50
+[###################...........]  63.2%  bin 108/171  x_center=11.00
+[#####################.........]  68.4%  bin 117/171  x_center=15.50
+[######################........]  73.7%  bin 126/171  x_center=20.00
+[########################......]  78.9%  bin 135/171  x_center=24.50
+[#########################.....]  84.2%  bin 144/171  x_center=29.00
+[###########################...]  89.5%  bin 153/171  x_center=33.50
+[############################..]  94.7%  bin 162/171  x_center=38.00
+[##############################] 100.0%  bin 171/171  x_center=42.50
+
+Done! Output written to box_size_outputs/box_15A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 16 Å -> box_size_outputs/box_16A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+16.0
+box_size_outputs
+8.0
+200
+box_size_outputs/box_16A.dat
+file8
+4096.0
+-50.0
+34.0
+169
+--- box_side=16.0 A  frames=200  x-bins=169 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/169  x_center=-42.00
+[##............................]   5.3%  bin 9/169  x_center=-38.00
+[###...........................]  10.7%  bin 18/169  x_center=-33.50
+[#####.........................]  16.0%  bin 27/169  x_center=-29.00
+[######........................]  21.3%  bin 36/169  x_center=-24.50
+[########......................]  26.6%  bin 45/169  x_center=-20.00
+[##########....................]  32.0%  bin 54/169  x_center=-15.50
+[###########...................]  37.3%  bin 63/169  x_center=-11.00
+[#############.................]  42.6%  bin 72/169  x_center=-6.50
+[##############................]  47.9%  bin 81/169  x_center=-2.00
+[################..............]  53.3%  bin 90/169  x_center=2.50
+[##################............]  58.6%  bin 99/169  x_center=7.00
+[###################...........]  63.9%  bin 108/169  x_center=11.50
+[#####################.........]  69.2%  bin 117/169  x_center=16.00
+[######################........]  74.6%  bin 126/169  x_center=20.50
+[########################......]  79.9%  bin 135/169  x_center=25.00
+[##########################....]  85.2%  bin 144/169  x_center=29.50
+[###########################...]  90.5%  bin 153/169  x_center=34.00
+[#############################.]  95.9%  bin 162/169  x_center=38.50
+[##############################] 100.0%  bin 169/169  x_center=42.00
+
+Done! Output written to box_size_outputs/box_16A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 17 Å -> box_size_outputs/box_17A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+17.0
+box_size_outputs
+8.5
+200
+box_size_outputs/box_17A.dat
+file8
+4913.0
+-50.0
+33.0
+167
+--- box_side=17.0 A  frames=200  x-bins=167 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/167  x_center=-41.50
+[##............................]   5.4%  bin 9/167  x_center=-37.50
+[###...........................]  10.8%  bin 18/167  x_center=-33.00
+[#####.........................]  16.2%  bin 27/167  x_center=-28.50
+[######........................]  21.6%  bin 36/167  x_center=-24.00
+[########......................]  26.9%  bin 45/167  x_center=-19.50
+[##########....................]  32.3%  bin 54/167  x_center=-15.00
+[###########...................]  37.7%  bin 63/167  x_center=-10.50
+[#############.................]  43.1%  bin 72/167  x_center=-6.00
+[###############...............]  48.5%  bin 81/167  x_center=-1.50
+[################..............]  53.9%  bin 90/167  x_center=3.00
+[##################............]  59.3%  bin 99/167  x_center=7.50
+[###################...........]  64.7%  bin 108/167  x_center=12.00
+[#####################.........]  70.1%  bin 117/167  x_center=16.50
+[#######################.......]  75.4%  bin 126/167  x_center=21.00
+[########################......]  80.8%  bin 135/167  x_center=25.50
+[##########################....]  86.2%  bin 144/167  x_center=30.00
+[###########################...]  91.6%  bin 153/167  x_center=34.50
+[#############################.]  97.0%  bin 162/167  x_center=39.00
+[##############################] 100.0%  bin 167/167  x_center=41.50
+
+Done! Output written to box_size_outputs/box_17A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 18 Å -> box_size_outputs/box_18A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+18.0
+box_size_outputs
+9.0
+200
+box_size_outputs/box_18A.dat
+file8
+5832.0
+-50.0
+32.0
+165
+--- box_side=18.0 A  frames=200  x-bins=165 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/165  x_center=-41.00
+[##............................]   5.5%  bin 9/165  x_center=-37.00
+[###...........................]  10.9%  bin 18/165  x_center=-32.50
+[#####.........................]  16.4%  bin 27/165  x_center=-28.00
+[#######.......................]  21.8%  bin 36/165  x_center=-23.50
+[########......................]  27.3%  bin 45/165  x_center=-19.00
+[##########....................]  32.7%  bin 54/165  x_center=-14.50
+[###########...................]  38.2%  bin 63/165  x_center=-10.00
+[#############.................]  43.6%  bin 72/165  x_center=-5.50
+[###############...............]  49.1%  bin 81/165  x_center=-1.00
+[################..............]  54.5%  bin 90/165  x_center=3.50
+[##################............]  60.0%  bin 99/165  x_center=8.00
+[####################..........]  65.5%  bin 108/165  x_center=12.50
+[#####################.........]  70.9%  bin 117/165  x_center=17.00
+[#######################.......]  76.4%  bin 126/165  x_center=21.50
+[#########################.....]  81.8%  bin 135/165  x_center=26.00
+[##########################....]  87.3%  bin 144/165  x_center=30.50
+[############################..]  92.7%  bin 153/165  x_center=35.00
+[#############################.]  98.2%  bin 162/165  x_center=39.50
+[##############################] 100.0%  bin 165/165  x_center=41.00
+
+Done! Output written to box_size_outputs/box_18A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 19 Å -> box_size_outputs/box_19A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+19.0
+box_size_outputs
+9.5
+200
+box_size_outputs/box_19A.dat
+file8
+6859.0
+-50.0
+31.0
+163
+--- box_side=19.0 A  frames=200  x-bins=163 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/163  x_center=-40.50
+[##............................]   5.5%  bin 9/163  x_center=-36.50
+[###...........................]  11.0%  bin 18/163  x_center=-32.00
+[#####.........................]  16.6%  bin 27/163  x_center=-27.50
+[#######.......................]  22.1%  bin 36/163  x_center=-23.00
+[########......................]  27.6%  bin 45/163  x_center=-18.50
+[##########....................]  33.1%  bin 54/163  x_center=-14.00
+[############..................]  38.7%  bin 63/163  x_center=-9.50
+[#############.................]  44.2%  bin 72/163  x_center=-5.00
+[###############...............]  49.7%  bin 81/163  x_center=-0.50
+[#################.............]  55.2%  bin 90/163  x_center=4.00
+[##################............]  60.7%  bin 99/163  x_center=8.50
+[####################..........]  66.3%  bin 108/163  x_center=13.00
+[######################........]  71.8%  bin 117/163  x_center=17.50
+[#######################.......]  77.3%  bin 126/163  x_center=22.00
+[#########################.....]  82.8%  bin 135/163  x_center=26.50
+[###########################...]  88.3%  bin 144/163  x_center=31.00
+[############################..]  93.9%  bin 153/163  x_center=35.50
+[##############################]  99.4%  bin 162/163  x_center=40.00
+[##############################] 100.0%  bin 163/163  x_center=40.50
+
+Done! Output written to box_size_outputs/box_19A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 20 Å -> box_size_outputs/box_20A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+20.0
+box_size_outputs
+10.0
+200
+box_size_outputs/box_20A.dat
+file8
+8000.0
+-50.0
+30.0
+161
+--- box_side=20.0 A  frames=200  x-bins=161 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/161  x_center=-40.00
+[##............................]   5.6%  bin 9/161  x_center=-36.00
+[###...........................]  11.2%  bin 18/161  x_center=-31.50
+[#####.........................]  16.8%  bin 27/161  x_center=-27.00
+[#######.......................]  22.4%  bin 36/161  x_center=-22.50
+[########......................]  28.0%  bin 45/161  x_center=-18.00
+[##########....................]  33.5%  bin 54/161  x_center=-13.50
+[############..................]  39.1%  bin 63/161  x_center=-9.00
+[#############.................]  44.7%  bin 72/161  x_center=-4.50
+[###############...............]  50.3%  bin 81/161  x_center=0.00
+[#################.............]  55.9%  bin 90/161  x_center=4.50
+[##################............]  61.5%  bin 99/161  x_center=9.00
+[####################..........]  67.1%  bin 108/161  x_center=13.50
+[######################........]  72.7%  bin 117/161  x_center=18.00
+[#######################.......]  78.3%  bin 126/161  x_center=22.50
+[#########################.....]  83.9%  bin 135/161  x_center=27.00
+[###########################...]  89.4%  bin 144/161  x_center=31.50
+[#############################.]  95.0%  bin 153/161  x_center=36.00
+[##############################] 100.0%  bin 161/161  x_center=40.00
+
+Done! Output written to box_size_outputs/box_20A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 21 Å -> box_size_outputs/box_21A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+21.0
+box_size_outputs
+10.5
+200
+box_size_outputs/box_21A.dat
+file8
+9261.0
+-50.0
+29.0
+159
+--- box_side=21.0 A  frames=200  x-bins=159 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/159  x_center=-39.50
+[##............................]   5.0%  bin 8/159  x_center=-36.00
+[###...........................]  10.1%  bin 16/159  x_center=-32.00
+[#####.........................]  15.1%  bin 24/159  x_center=-28.00
+[######........................]  20.1%  bin 32/159  x_center=-24.00
+[########......................]  25.2%  bin 40/159  x_center=-20.00
+[#########.....................]  30.2%  bin 48/159  x_center=-16.00
+[###########...................]  35.2%  bin 56/159  x_center=-12.00
+[############..................]  40.3%  bin 64/159  x_center=-8.00
+[##############................]  45.3%  bin 72/159  x_center=-4.00
+[###############...............]  50.3%  bin 80/159  x_center=0.00
+[#################.............]  55.3%  bin 88/159  x_center=4.00
+[##################............]  60.4%  bin 96/159  x_center=8.00
+[####################..........]  65.4%  bin 104/159  x_center=12.00
+[#####################.........]  70.4%  bin 112/159  x_center=16.00
+[#######################.......]  75.5%  bin 120/159  x_center=20.00
+[########################......]  80.5%  bin 128/159  x_center=24.00
+[##########################....]  85.5%  bin 136/159  x_center=28.00
+[###########################...]  90.6%  bin 144/159  x_center=32.00
+[#############################.]  95.6%  bin 152/159  x_center=36.00
+[##############################] 100.0%  bin 159/159  x_center=39.50
+
+Done! Output written to box_size_outputs/box_21A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 22 Å -> box_size_outputs/box_22A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+22.0
+box_size_outputs
+11.0
+200
+box_size_outputs/box_22A.dat
+file8
+10648.0
+-50.0
+28.0
+157
+--- box_side=22.0 A  frames=200  x-bins=157 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/157  x_center=-39.00
+[##............................]   5.1%  bin 8/157  x_center=-35.50
+[###...........................]  10.2%  bin 16/157  x_center=-31.50
+[#####.........................]  15.3%  bin 24/157  x_center=-27.50
+[######........................]  20.4%  bin 32/157  x_center=-23.50
+[########......................]  25.5%  bin 40/157  x_center=-19.50
+[#########.....................]  30.6%  bin 48/157  x_center=-15.50
+[###########...................]  35.7%  bin 56/157  x_center=-11.50
+[############..................]  40.8%  bin 64/157  x_center=-7.50
+[##############................]  45.9%  bin 72/157  x_center=-3.50
+[###############...............]  51.0%  bin 80/157  x_center=0.50
+[#################.............]  56.1%  bin 88/157  x_center=4.50
+[##################............]  61.1%  bin 96/157  x_center=8.50
+[####################..........]  66.2%  bin 104/157  x_center=12.50
+[#####################.........]  71.3%  bin 112/157  x_center=16.50
+[#######################.......]  76.4%  bin 120/157  x_center=20.50
+[########################......]  81.5%  bin 128/157  x_center=24.50
+[##########################....]  86.6%  bin 136/157  x_center=28.50
+[############################..]  91.7%  bin 144/157  x_center=32.50
+[#############################.]  96.8%  bin 152/157  x_center=36.50
+[##############################] 100.0%  bin 157/157  x_center=39.00
+
+Done! Output written to box_size_outputs/box_22A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 23 Å -> box_size_outputs/box_23A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+23.0
+box_size_outputs
+11.5
+200
+box_size_outputs/box_23A.dat
+file8
+12167.0
+-50.0
+27.0
+155
+--- box_side=23.0 A  frames=200  x-bins=155 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.6%  bin 1/155  x_center=-38.50
+[##............................]   5.2%  bin 8/155  x_center=-35.00
+[###...........................]  10.3%  bin 16/155  x_center=-31.00
+[#####.........................]  15.5%  bin 24/155  x_center=-27.00
+[######........................]  20.6%  bin 32/155  x_center=-23.00
+[########......................]  25.8%  bin 40/155  x_center=-19.00
+[#########.....................]  31.0%  bin 48/155  x_center=-15.00
+[###########...................]  36.1%  bin 56/155  x_center=-11.00
+[############..................]  41.3%  bin 64/155  x_center=-7.00
+[##############................]  46.5%  bin 72/155  x_center=-3.00
+[###############...............]  51.6%  bin 80/155  x_center=1.00
+[#################.............]  56.8%  bin 88/155  x_center=5.00
+[###################...........]  61.9%  bin 96/155  x_center=9.00
+[####################..........]  67.1%  bin 104/155  x_center=13.00
+[######################........]  72.3%  bin 112/155  x_center=17.00
+[#######################.......]  77.4%  bin 120/155  x_center=21.00
+[#########################.....]  82.6%  bin 128/155  x_center=25.00
+[##########################....]  87.7%  bin 136/155  x_center=29.00
+[############################..]  92.9%  bin 144/155  x_center=33.00
+[#############################.]  98.1%  bin 152/155  x_center=37.00
+[##############################] 100.0%  bin 155/155  x_center=38.50
+
+Done! Output written to box_size_outputs/box_23A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 24 Å -> box_size_outputs/box_24A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+24.0
+box_size_outputs
+12.0
+200
+box_size_outputs/box_24A.dat
+file8
+13824.0
+-50.0
+26.0
+153
+--- box_side=24.0 A  frames=200  x-bins=153 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/153  x_center=-38.00
+[##............................]   5.2%  bin 8/153  x_center=-34.50
+[###...........................]  10.5%  bin 16/153  x_center=-30.50
+[#####.........................]  15.7%  bin 24/153  x_center=-26.50
+[######........................]  20.9%  bin 32/153  x_center=-22.50
+[########......................]  26.1%  bin 40/153  x_center=-18.50
+[#########.....................]  31.4%  bin 48/153  x_center=-14.50
+[###########...................]  36.6%  bin 56/153  x_center=-10.50
+[#############.................]  41.8%  bin 64/153  x_center=-6.50
+[##############................]  47.1%  bin 72/153  x_center=-2.50
+[################..............]  52.3%  bin 80/153  x_center=1.50
+[#################.............]  57.5%  bin 88/153  x_center=5.50
+[###################...........]  62.7%  bin 96/153  x_center=9.50
+[####################..........]  68.0%  bin 104/153  x_center=13.50
+[######################........]  73.2%  bin 112/153  x_center=17.50
+[########################......]  78.4%  bin 120/153  x_center=21.50
+[#########################.....]  83.7%  bin 128/153  x_center=25.50
+[###########################...]  88.9%  bin 136/153  x_center=29.50
+[############################..]  94.1%  bin 144/153  x_center=33.50
+[##############################]  99.3%  bin 152/153  x_center=37.50
+[##############################] 100.0%  bin 153/153  x_center=38.00
+
+Done! Output written to box_size_outputs/box_24A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 25 Å -> box_size_outputs/box_25A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+25.0
+box_size_outputs
+12.5
+200
+box_size_outputs/box_25A.dat
+file8
+15625.0
+-50.0
+25.0
+151
+--- box_side=25.0 A  frames=200  x-bins=151 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/151  x_center=-37.50
+[##............................]   5.3%  bin 8/151  x_center=-34.00
+[###...........................]  10.6%  bin 16/151  x_center=-30.00
+[#####.........................]  15.9%  bin 24/151  x_center=-26.00
+[######........................]  21.2%  bin 32/151  x_center=-22.00
+[########......................]  26.5%  bin 40/151  x_center=-18.00
+[##########....................]  31.8%  bin 48/151  x_center=-14.00
+[###########...................]  37.1%  bin 56/151  x_center=-10.00
+[#############.................]  42.4%  bin 64/151  x_center=-6.00
+[##############................]  47.7%  bin 72/151  x_center=-2.00
+[################..............]  53.0%  bin 80/151  x_center=2.00
+[#################.............]  58.3%  bin 88/151  x_center=6.00
+[###################...........]  63.6%  bin 96/151  x_center=10.00
+[#####################.........]  68.9%  bin 104/151  x_center=14.00
+[######################........]  74.2%  bin 112/151  x_center=18.00
+[########################......]  79.5%  bin 120/151  x_center=22.00
+[#########################.....]  84.8%  bin 128/151  x_center=26.00
+[###########################...]  90.1%  bin 136/151  x_center=30.00
+[#############################.]  95.4%  bin 144/151  x_center=34.00
+[##############################] 100.0%  bin 151/151  x_center=37.50
+
+Done! Output written to box_size_outputs/box_25A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 26 Å -> box_size_outputs/box_26A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+26.0
+box_size_outputs
+13.0
+200
+box_size_outputs/box_26A.dat
+file8
+17576.0
+-50.0
+24.0
+149
+--- box_side=26.0 A  frames=200  x-bins=149 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/149  x_center=-37.00
+[##............................]   5.4%  bin 8/149  x_center=-33.50
+[###...........................]  10.7%  bin 16/149  x_center=-29.50
+[#####.........................]  16.1%  bin 24/149  x_center=-25.50
+[######........................]  21.5%  bin 32/149  x_center=-21.50
+[########......................]  26.8%  bin 40/149  x_center=-17.50
+[##########....................]  32.2%  bin 48/149  x_center=-13.50
+[###########...................]  37.6%  bin 56/149  x_center=-9.50
+[#############.................]  43.0%  bin 64/149  x_center=-5.50
+[##############................]  48.3%  bin 72/149  x_center=-1.50
+[################..............]  53.7%  bin 80/149  x_center=2.50
+[##################............]  59.1%  bin 88/149  x_center=6.50
+[###################...........]  64.4%  bin 96/149  x_center=10.50
+[#####################.........]  69.8%  bin 104/149  x_center=14.50
+[#######################.......]  75.2%  bin 112/149  x_center=18.50
+[########################......]  80.5%  bin 120/149  x_center=22.50
+[##########################....]  85.9%  bin 128/149  x_center=26.50
+[###########################...]  91.3%  bin 136/149  x_center=30.50
+[#############################.]  96.6%  bin 144/149  x_center=34.50
+[##############################] 100.0%  bin 149/149  x_center=37.00
+
+Done! Output written to box_size_outputs/box_26A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 27 Å -> box_size_outputs/box_27A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+27.0
+box_size_outputs
+13.5
+200
+box_size_outputs/box_27A.dat
+file8
+19683.0
+-50.0
+23.0
+147
+--- box_side=27.0 A  frames=200  x-bins=147 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/147  x_center=-36.50
+[##............................]   5.4%  bin 8/147  x_center=-33.00
+[###...........................]  10.9%  bin 16/147  x_center=-29.00
+[#####.........................]  16.3%  bin 24/147  x_center=-25.00
+[#######.......................]  21.8%  bin 32/147  x_center=-21.00
+[########......................]  27.2%  bin 40/147  x_center=-17.00
+[##########....................]  32.7%  bin 48/147  x_center=-13.00
+[###########...................]  38.1%  bin 56/147  x_center=-9.00
+[#############.................]  43.5%  bin 64/147  x_center=-5.00
+[###############...............]  49.0%  bin 72/147  x_center=-1.00
+[################..............]  54.4%  bin 80/147  x_center=3.00
+[##################............]  59.9%  bin 88/147  x_center=7.00
+[####################..........]  65.3%  bin 96/147  x_center=11.00
+[#####################.........]  70.7%  bin 104/147  x_center=15.00
+[#######################.......]  76.2%  bin 112/147  x_center=19.00
+[########################......]  81.6%  bin 120/147  x_center=23.00
+[##########################....]  87.1%  bin 128/147  x_center=27.00
+[############################..]  92.5%  bin 136/147  x_center=31.00
+[#############################.]  98.0%  bin 144/147  x_center=35.00
+[##############################] 100.0%  bin 147/147  x_center=36.50
+
+Done! Output written to box_size_outputs/box_27A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 28 Å -> box_size_outputs/box_28A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+28.0
+box_size_outputs
+14.0
+200
+box_size_outputs/box_28A.dat
+file8
+21952.0
+-50.0
+22.0
+145
+--- box_side=28.0 A  frames=200  x-bins=145 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/145  x_center=-36.00
+[##............................]   5.5%  bin 8/145  x_center=-32.50
+[###...........................]  11.0%  bin 16/145  x_center=-28.50
+[#####.........................]  16.6%  bin 24/145  x_center=-24.50
+[#######.......................]  22.1%  bin 32/145  x_center=-20.50
+[########......................]  27.6%  bin 40/145  x_center=-16.50
+[##########....................]  33.1%  bin 48/145  x_center=-12.50
+[############..................]  38.6%  bin 56/145  x_center=-8.50
+[#############.................]  44.1%  bin 64/145  x_center=-4.50
+[###############...............]  49.7%  bin 72/145  x_center=-0.50
+[#################.............]  55.2%  bin 80/145  x_center=3.50
+[##################............]  60.7%  bin 88/145  x_center=7.50
+[####################..........]  66.2%  bin 96/145  x_center=11.50
+[######################........]  71.7%  bin 104/145  x_center=15.50
+[#######################.......]  77.2%  bin 112/145  x_center=19.50
+[#########################.....]  82.8%  bin 120/145  x_center=23.50
+[##########################....]  88.3%  bin 128/145  x_center=27.50
+[############################..]  93.8%  bin 136/145  x_center=31.50
+[##############################]  99.3%  bin 144/145  x_center=35.50
+[##############################] 100.0%  bin 145/145  x_center=36.00
+
+Done! Output written to box_size_outputs/box_28A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 29 Å -> box_size_outputs/box_29A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+29.0
+box_size_outputs
+14.5
+200
+box_size_outputs/box_29A.dat
+file8
+24389.0
+-50.0
+21.0
+143
+--- box_side=29.0 A  frames=200  x-bins=143 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/143  x_center=-35.50
+[##............................]   5.6%  bin 8/143  x_center=-32.00
+[###...........................]  11.2%  bin 16/143  x_center=-28.00
+[#####.........................]  16.8%  bin 24/143  x_center=-24.00
+[#######.......................]  22.4%  bin 32/143  x_center=-20.00
+[########......................]  28.0%  bin 40/143  x_center=-16.00
+[##########....................]  33.6%  bin 48/143  x_center=-12.00
+[############..................]  39.2%  bin 56/143  x_center=-8.00
+[#############.................]  44.8%  bin 64/143  x_center=-4.00
+[###############...............]  50.3%  bin 72/143  x_center=0.00
+[#################.............]  55.9%  bin 80/143  x_center=4.00
+[##################............]  61.5%  bin 88/143  x_center=8.00
+[####################..........]  67.1%  bin 96/143  x_center=12.00
+[######################........]  72.7%  bin 104/143  x_center=16.00
+[#######################.......]  78.3%  bin 112/143  x_center=20.00
+[#########################.....]  83.9%  bin 120/143  x_center=24.00
+[###########################...]  89.5%  bin 128/143  x_center=28.00
+[#############################.]  95.1%  bin 136/143  x_center=32.00
+[##############################] 100.0%  bin 143/143  x_center=35.50
+
+Done! Output written to box_size_outputs/box_29A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 30 Å -> box_size_outputs/box_30A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+30.0
+box_size_outputs
+15.0
+200
+box_size_outputs/box_30A.dat
+file8
+27000.0
+-50.0
+20.0
+141
+--- box_side=30.0 A  frames=200  x-bins=141 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/141  x_center=-35.00
+[##............................]   5.7%  bin 8/141  x_center=-31.50
+[###...........................]  11.3%  bin 16/141  x_center=-27.50
+[#####.........................]  17.0%  bin 24/141  x_center=-23.50
+[#######.......................]  22.7%  bin 32/141  x_center=-19.50
+[#########.....................]  28.4%  bin 40/141  x_center=-15.50
+[##########....................]  34.0%  bin 48/141  x_center=-11.50
+[############..................]  39.7%  bin 56/141  x_center=-7.50
+[##############................]  45.4%  bin 64/141  x_center=-3.50
+[###############...............]  51.1%  bin 72/141  x_center=0.50
+[#################.............]  56.7%  bin 80/141  x_center=4.50
+[###################...........]  62.4%  bin 88/141  x_center=8.50
+[####################..........]  68.1%  bin 96/141  x_center=12.50
+[######################........]  73.8%  bin 104/141  x_center=16.50
+[########################......]  79.4%  bin 112/141  x_center=20.50
+[##########################....]  85.1%  bin 120/141  x_center=24.50
+[###########################...]  90.8%  bin 128/141  x_center=28.50
+[#############################.]  96.5%  bin 136/141  x_center=32.50
+[##############################] 100.0%  bin 141/141  x_center=35.00
+
+Done! Output written to box_size_outputs/box_30A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 31 Å -> box_size_outputs/box_31A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+31.0
+box_size_outputs
+15.5
+200
+box_size_outputs/box_31A.dat
+file8
+29791.0
+-50.0
+19.0
+139
+--- box_side=31.0 A  frames=200  x-bins=139 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/139  x_center=-34.50
+[##............................]   5.0%  bin 7/139  x_center=-31.50
+[###...........................]  10.1%  bin 14/139  x_center=-28.00
+[#####.........................]  15.1%  bin 21/139  x_center=-24.50
+[######........................]  20.1%  bin 28/139  x_center=-21.00
+[########......................]  25.2%  bin 35/139  x_center=-17.50
+[#########.....................]  30.2%  bin 42/139  x_center=-14.00
+[###########...................]  35.3%  bin 49/139  x_center=-10.50
+[############..................]  40.3%  bin 56/139  x_center=-7.00
+[##############................]  45.3%  bin 63/139  x_center=-3.50
+[###############...............]  50.4%  bin 70/139  x_center=0.00
+[#################.............]  55.4%  bin 77/139  x_center=3.50
+[##################............]  60.4%  bin 84/139  x_center=7.00
+[####################..........]  65.5%  bin 91/139  x_center=10.50
+[#####################.........]  70.5%  bin 98/139  x_center=14.00
+[#######################.......]  75.5%  bin 105/139  x_center=17.50
+[########################......]  80.6%  bin 112/139  x_center=21.00
+[##########################....]  85.6%  bin 119/139  x_center=24.50
+[###########################...]  90.6%  bin 126/139  x_center=28.00
+[#############################.]  95.7%  bin 133/139  x_center=31.50
+[##############################] 100.0%  bin 139/139  x_center=34.50
+
+Done! Output written to box_size_outputs/box_31A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 32 Å -> box_size_outputs/box_32A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+32.0
+box_size_outputs
+16.0
+200
+box_size_outputs/box_32A.dat
+file8
+32768.0
+-50.0
+18.0
+137
+--- box_side=32.0 A  frames=200  x-bins=137 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/137  x_center=-34.00
+[##............................]   5.1%  bin 7/137  x_center=-31.00
+[###...........................]  10.2%  bin 14/137  x_center=-27.50
+[#####.........................]  15.3%  bin 21/137  x_center=-24.00
+[######........................]  20.4%  bin 28/137  x_center=-20.50
+[########......................]  25.5%  bin 35/137  x_center=-17.00
+[#########.....................]  30.7%  bin 42/137  x_center=-13.50
+[###########...................]  35.8%  bin 49/137  x_center=-10.00
+[############..................]  40.9%  bin 56/137  x_center=-6.50
+[##############................]  46.0%  bin 63/137  x_center=-3.00
+[###############...............]  51.1%  bin 70/137  x_center=0.50
+[#################.............]  56.2%  bin 77/137  x_center=4.00
+[##################............]  61.3%  bin 84/137  x_center=7.50
+[####################..........]  66.4%  bin 91/137  x_center=11.00
+[#####################.........]  71.5%  bin 98/137  x_center=14.50
+[#######################.......]  76.6%  bin 105/137  x_center=18.00
+[#########################.....]  81.8%  bin 112/137  x_center=21.50
+[##########################....]  86.9%  bin 119/137  x_center=25.00
+[############################..]  92.0%  bin 126/137  x_center=28.50
+[#############################.]  97.1%  bin 133/137  x_center=32.00
+[##############################] 100.0%  bin 137/137  x_center=34.00
+
+Done! Output written to box_size_outputs/box_32A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 33 Å -> box_size_outputs/box_33A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+33.0
+box_size_outputs
+16.5
+200
+box_size_outputs/box_33A.dat
+file8
+35937.0
+-50.0
+17.0
+135
+--- box_side=33.0 A  frames=200  x-bins=135 (this pass is slow; inner loop = all frames per bin) ---
+0
+[..............................]   0.7%  bin 1/135  x_center=-33.50
+[##............................]   5.2%  bin 7/135  x_center=-30.50
+[###...........................]  10.4%  bin 14/135  x_center=-27.00
+[#####.........................]  15.6%  bin 21/135  x_center=-23.50
+[######........................]  20.7%  bin 28/135  x_center=-20.00
+[########......................]  25.9%  bin 35/135  x_center=-16.50
+[#########.....................]  31.1%  bin 42/135  x_center=-13.00
+[###########...................]  36.3%  bin 49/135  x_center=-9.50
+[############..................]  41.5%  bin 56/135  x_center=-6.00
+[##############................]  46.7%  bin 63/135  x_center=-2.50
+[################..............]  51.9%  bin 70/135  x_center=1.00
+[#################.............]  57.0%  bin 77/135  x_center=4.50
+[###################...........]  62.2%  bin 84/135  x_center=8.00
+[####################..........]  67.4%  bin 91/135  x_center=11.50
+[######################........]  72.6%  bin 98/135  x_center=15.00
+[#######################.......]  77.8%  bin 105/135  x_center=18.50
+[#########################.....]  83.0%  bin 112/135  x_center=22.00
+[##########################....]  88.1%  bin 119/135  x_center=25.50
+[############################..]  93.3%  bin 126/135  x_center=29.00
+[##############################]  98.5%  bin 133/135  x_center=32.50
+[##############################] 100.0%  bin 135/135  x_center=33.50
+
+Done! Output written to box_size_outputs/box_33A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 34 Å -> box_size_outputs/box_34A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+34.0
+box_size_outputs
+17.0
+200
+box_size_outputs/box_34A.dat
+file8
+39304.0
+1.1333333333333333
+-50.0
+16.0
+59
+--- box_side=34.0 A  dx=1.1333 A  frames=200  x-bins=59 (inner loop = all frames per bin) ---
+0
+[#.............................]   1.7%  bin 1/59  x_center=-33.00
+[##............................]   5.1%  bin 3/59  x_center=-30.73
+[###...........................]  10.2%  bin 6/59  x_center=-27.33
+[#####.........................]  15.3%  bin 9/59  x_center=-23.93
+[######........................]  20.3%  bin 12/59  x_center=-20.53
+[########......................]  25.4%  bin 15/59  x_center=-17.13
+[#########.....................]  30.5%  bin 18/59  x_center=-13.73
+[###########...................]  35.6%  bin 21/59  x_center=-10.33
+[############..................]  40.7%  bin 24/59  x_center=-6.93
+[##############................]  45.8%  bin 27/59  x_center=-3.53
+[###############...............]  50.8%  bin 30/59  x_center=-0.13
+[#################.............]  55.9%  bin 33/59  x_center=3.27
+[##################............]  61.0%  bin 36/59  x_center=6.67
+[####################..........]  66.1%  bin 39/59  x_center=10.07
+[#####################.........]  71.2%  bin 42/59  x_center=13.47
+[#######################.......]  76.3%  bin 45/59  x_center=16.87
+[########################......]  81.4%  bin 48/59  x_center=20.27
+[##########################....]  86.4%  bin 51/59  x_center=23.67
+[###########################...]  91.5%  bin 54/59  x_center=27.07
+[#############################.]  96.6%  bin 57/59  x_center=30.47
+[##############################] 100.0%  bin 59/59  x_center=32.73
+
+Done! Output written to box_size_outputs/box_34A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 35 Å -> box_size_outputs/box_35A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+35.0
+box_size_outputs
+17.5
+200
+box_size_outputs/box_35A.dat
+file8
+42875.0
+1.1666666666666667
+-50.0
+15.0
+56
+--- box_side=35.0 A  dx=1.1667 A  frames=200  x-bins=56 (inner loop = all frames per bin) ---
+0
+[#.............................]   1.8%  bin 1/56  x_center=-32.50
+[##............................]   5.4%  bin 3/56  x_center=-30.17
+[###...........................]  10.7%  bin 6/56  x_center=-26.67
+[#####.........................]  16.1%  bin 9/56  x_center=-23.17
+[######........................]  21.4%  bin 12/56  x_center=-19.67
+[########......................]  26.8%  bin 15/56  x_center=-16.17
+[##########....................]  32.1%  bin 18/56  x_center=-12.67
+[###########...................]  37.5%  bin 21/56  x_center=-9.17
+[#############.................]  42.9%  bin 24/56  x_center=-5.67
+[##############................]  48.2%  bin 27/56  x_center=-2.17
+[################..............]  53.6%  bin 30/56  x_center=1.33
+[##################............]  58.9%  bin 33/56  x_center=4.83
+[###################...........]  64.3%  bin 36/56  x_center=8.33
+[#####################.........]  69.6%  bin 39/56  x_center=11.83
+[#######################.......]  75.0%  bin 42/56  x_center=15.33
+[########################......]  80.4%  bin 45/56  x_center=18.83
+[##########################....]  85.7%  bin 48/56  x_center=22.33
+[###########################...]  91.1%  bin 51/56  x_center=25.83
+[#############################.]  96.4%  bin 54/56  x_center=29.33
+[##############################] 100.0%  bin 56/56  x_center=31.67
+
+Done! Output written to box_size_outputs/box_35A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 36 Å -> box_size_outputs/box_36A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+36.0
+box_size_outputs
+18.0
+200
+box_size_outputs/box_36A.dat
+file8
+46656.0
+1.2
+-50.0
+14.0
+54
+--- box_side=36.0 A  dx=1.2000 A  frames=200  x-bins=54 (inner loop = all frames per bin) ---
+0
+[#.............................]   1.9%  bin 1/54  x_center=-32.00
+[##............................]   5.6%  bin 3/54  x_center=-29.60
+[###...........................]  11.1%  bin 6/54  x_center=-26.00
+[#####.........................]  16.7%  bin 9/54  x_center=-22.40
+[#######.......................]  22.2%  bin 12/54  x_center=-18.80
+[########......................]  27.8%  bin 15/54  x_center=-15.20
+[##########....................]  33.3%  bin 18/54  x_center=-11.60
+[############..................]  38.9%  bin 21/54  x_center=-8.00
+[#############.................]  44.4%  bin 24/54  x_center=-4.40
+[###############...............]  50.0%  bin 27/54  x_center=-0.80
+[#################.............]  55.6%  bin 30/54  x_center=2.80
+[##################............]  61.1%  bin 33/54  x_center=6.40
+[####################..........]  66.7%  bin 36/54  x_center=10.00
+[######################........]  72.2%  bin 39/54  x_center=13.60
+[#######################.......]  77.8%  bin 42/54  x_center=17.20
+[#########################.....]  83.3%  bin 45/54  x_center=20.80
+[###########################...]  88.9%  bin 48/54  x_center=24.40
+[############################..]  94.4%  bin 51/54  x_center=28.00
+[##############################] 100.0%  bin 54/54  x_center=31.60
+
+Done! Output written to box_size_outputs/box_36A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 37 Å -> box_size_outputs/box_37A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+37.0
+box_size_outputs
+18.5
+200
+box_size_outputs/box_37A.dat
+file8
+50653.0
+1.2333333333333334
+-50.0
+13.0
+52
+--- box_side=37.0 A  dx=1.2333 A  frames=200  x-bins=52 (inner loop = all frames per bin) ---
+0
+[#.............................]   1.9%  bin 1/52  x_center=-31.50
+[##............................]   5.8%  bin 3/52  x_center=-29.03
+[###...........................]  11.5%  bin 6/52  x_center=-25.33
+[#####.........................]  17.3%  bin 9/52  x_center=-21.63
+[#######.......................]  23.1%  bin 12/52  x_center=-17.93
+[#########.....................]  28.8%  bin 15/52  x_center=-14.23
+[##########....................]  34.6%  bin 18/52  x_center=-10.53
+[############..................]  40.4%  bin 21/52  x_center=-6.83
+[##############................]  46.2%  bin 24/52  x_center=-3.13
+[################..............]  51.9%  bin 27/52  x_center=0.57
+[#################.............]  57.7%  bin 30/52  x_center=4.27
+[###################...........]  63.5%  bin 33/52  x_center=7.97
+[#####################.........]  69.2%  bin 36/52  x_center=11.67
+[#######################.......]  75.0%  bin 39/52  x_center=15.37
+[########################......]  80.8%  bin 42/52  x_center=19.07
+[##########################....]  86.5%  bin 45/52  x_center=22.77
+[############################..]  92.3%  bin 48/52  x_center=26.47
+[#############################.]  98.1%  bin 51/52  x_center=30.17
+[##############################] 100.0%  bin 52/52  x_center=31.40
+
+Done! Output written to box_size_outputs/box_37A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 38 Å -> box_size_outputs/box_38A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+38.0
+box_size_outputs
+19.0
+200
+box_size_outputs/box_38A.dat
+file8
+54872.0
+1.2666666666666666
+-50.0
+12.0
+49
+--- box_side=38.0 A  dx=1.2667 A  frames=200  x-bins=49 (inner loop = all frames per bin) ---
+0
+[#.............................]   2.0%  bin 1/49  x_center=-31.00
+[##............................]   6.1%  bin 3/49  x_center=-28.47
+[####..........................]  12.2%  bin 6/49  x_center=-24.67
+[######........................]  18.4%  bin 9/49  x_center=-20.87
+[#######.......................]  24.5%  bin 12/49  x_center=-17.07
+[#########.....................]  30.6%  bin 15/49  x_center=-13.27
+[###########...................]  36.7%  bin 18/49  x_center=-9.47
+[#############.................]  42.9%  bin 21/49  x_center=-5.67
+[###############...............]  49.0%  bin 24/49  x_center=-1.87
+[#################.............]  55.1%  bin 27/49  x_center=1.93
+[##################............]  61.2%  bin 30/49  x_center=5.73
+[####################..........]  67.3%  bin 33/49  x_center=9.53
+[######################........]  73.5%  bin 36/49  x_center=13.33
+[########################......]  79.6%  bin 39/49  x_center=17.13
+[##########################....]  85.7%  bin 42/49  x_center=20.93
+[############################..]  91.8%  bin 45/49  x_center=24.73
+[#############################.]  98.0%  bin 48/49  x_center=28.53
+[##############################] 100.0%  bin 49/49  x_center=29.80
+
+Done! Output written to box_size_outputs/box_38A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 39 Å -> box_size_outputs/box_39A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+39.0
+box_size_outputs
+19.5
+200
+box_size_outputs/box_39A.dat
+file8
+59319.0
+1.3
+-50.0
+11.0
+47
+--- box_side=39.0 A  dx=1.3000 A  frames=200  x-bins=47 (inner loop = all frames per bin) ---
+0
+[#.............................]   2.1%  bin 1/47  x_center=-30.50
+[##............................]   6.4%  bin 3/47  x_center=-27.90
+[####..........................]  12.8%  bin 6/47  x_center=-24.00
+[######........................]  19.1%  bin 9/47  x_center=-20.10
+[########......................]  25.5%  bin 12/47  x_center=-16.20
+[##########....................]  31.9%  bin 15/47  x_center=-12.30
+[###########...................]  38.3%  bin 18/47  x_center=-8.40
+[#############.................]  44.7%  bin 21/47  x_center=-4.50
+[###############...............]  51.1%  bin 24/47  x_center=-0.60
+[#################.............]  57.4%  bin 27/47  x_center=3.30
+[###################...........]  63.8%  bin 30/47  x_center=7.20
+[#####################.........]  70.2%  bin 33/47  x_center=11.10
+[#######################.......]  76.6%  bin 36/47  x_center=15.00
+[#########################.....]  83.0%  bin 39/47  x_center=18.90
+[###########################...]  89.4%  bin 42/47  x_center=22.80
+[#############################.]  95.7%  bin 45/47  x_center=26.70
+[##############################] 100.0%  bin 47/47  x_center=29.30
+
+Done! Output written to box_size_outputs/box_39A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 40 Å -> box_size_outputs/box_40A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+40.0
+box_size_outputs
+20.0
+200
+box_size_outputs/box_40A.dat
+file8
+64000.0
+1.3333333333333333
+-50.0
+10.0
+46
+--- box_side=40.0 A  dx=1.3333 A  frames=200  x-bins=46 (inner loop = all frames per bin) ---
+0
+[#.............................]   2.2%  bin 1/46  x_center=-30.00
+[##............................]   6.5%  bin 3/46  x_center=-27.33
+[####..........................]  13.0%  bin 6/46  x_center=-23.33
+[######........................]  19.6%  bin 9/46  x_center=-19.33
+[########......................]  26.1%  bin 12/46  x_center=-15.33
+[##########....................]  32.6%  bin 15/46  x_center=-11.33
+[############..................]  39.1%  bin 18/46  x_center=-7.33
+[##############................]  45.7%  bin 21/46  x_center=-3.33
+[################..............]  52.2%  bin 24/46  x_center=0.67
+[##################............]  58.7%  bin 27/46  x_center=4.67
+[####################..........]  65.2%  bin 30/46  x_center=8.67
+[######################........]  71.7%  bin 33/46  x_center=12.67
+[#######################.......]  78.3%  bin 36/46  x_center=16.67
+[#########################.....]  84.8%  bin 39/46  x_center=20.67
+[###########################...]  91.3%  bin 42/46  x_center=24.67
+[#############################.]  97.8%  bin 45/46  x_center=28.67
+
+Done! Output written to box_size_outputs/box_40A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 41 Å -> box_size_outputs/box_41A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+41.0
+box_size_outputs
+20.5
+200
+box_size_outputs/box_41A.dat
+file8
+68921.0
+1.3666666666666667
+-50.0
+9.0
+44
+--- box_side=41.0 A  dx=1.3667 A  frames=200  x-bins=44 (inner loop = all frames per bin) ---
+0
+[#.............................]   2.3%  bin 1/44  x_center=-29.50
+[##............................]   6.8%  bin 3/44  x_center=-26.77
+[####..........................]  13.6%  bin 6/44  x_center=-22.67
+[######........................]  20.5%  bin 9/44  x_center=-18.57
+[########......................]  27.3%  bin 12/44  x_center=-14.47
+[##########....................]  34.1%  bin 15/44  x_center=-10.37
+[############..................]  40.9%  bin 18/44  x_center=-6.27
+[##############................]  47.7%  bin 21/44  x_center=-2.17
+[################..............]  54.5%  bin 24/44  x_center=1.93
+[##################............]  61.4%  bin 27/44  x_center=6.03
+[####################..........]  68.2%  bin 30/44  x_center=10.13
+[#######################.......]  75.0%  bin 33/44  x_center=14.23
+[#########################.....]  81.8%  bin 36/44  x_center=18.33
+[###########################...]  88.6%  bin 39/44  x_center=22.43
+[#############################.]  95.5%  bin 42/44  x_center=26.53
+[##############################] 100.0%  bin 44/44  x_center=29.27
+
+Done! Output written to box_size_outputs/box_41A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 42 Å -> box_size_outputs/box_42A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+42.0
+box_size_outputs
+21.0
+200
+box_size_outputs/box_42A.dat
+file8
+74088.0
+1.4
+-50.0
+8.0
+42
+--- box_side=42.0 A  dx=1.4000 A  frames=200  x-bins=42 (inner loop = all frames per bin) ---
+0
+[#.............................]   2.4%  bin 1/42  x_center=-29.00
+[##............................]   7.1%  bin 3/42  x_center=-26.20
+[####..........................]  14.3%  bin 6/42  x_center=-22.00
+[######........................]  21.4%  bin 9/42  x_center=-17.80
+[#########.....................]  28.6%  bin 12/42  x_center=-13.60
+[###########...................]  35.7%  bin 15/42  x_center=-9.40
+[#############.................]  42.9%  bin 18/42  x_center=-5.20
+[###############...............]  50.0%  bin 21/42  x_center=-1.00
+[#################.............]  57.1%  bin 24/42  x_center=3.20
+[###################...........]  64.3%  bin 27/42  x_center=7.40
+[#####################.........]  71.4%  bin 30/42  x_center=11.60
+[########################......]  78.6%  bin 33/42  x_center=15.80
+[##########################....]  85.7%  bin 36/42  x_center=20.00
+[############################..]  92.9%  bin 39/42  x_center=24.20
+[##############################] 100.0%  bin 42/42  x_center=28.40
+
+Done! Output written to box_size_outputs/box_42A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 43 Å -> box_size_outputs/box_43A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+43.0
+box_size_outputs
+21.5
+200
+box_size_outputs/box_43A.dat
+file8
+79507.0
+-50.0
+7.0
+115
+--- box_side=43.0 A  frames=200  x-bins=115 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   0.9%  bin 1/115  x_center=-28.50
+can't read "dx": no such variable
+
+Done! Output written to box_size_outputs/box_43A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 44 Å -> box_size_outputs/box_44A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+44.0
+box_size_outputs
+22.0
+200
+box_size_outputs/box_44A.dat
+file8
+85184.0
+-50.0
+6.0
+113
+--- box_side=44.0 A  frames=200  x-bins=113 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   0.9%  bin 1/113  x_center=-28.00
+[##............................]   5.3%  bin 6/113  x_center=-25.50
+[###...........................]  10.6%  bin 12/113  x_center=-22.50
+[#####.........................]  15.9%  bin 18/113  x_center=-19.50
+[######........................]  21.2%  bin 24/113  x_center=-16.50
+[########......................]  26.5%  bin 30/113  x_center=-13.50
+[##########....................]  31.9%  bin 36/113  x_center=-10.50
+[###########...................]  37.2%  bin 42/113  x_center=-7.50
+[#############.................]  42.5%  bin 48/113  x_center=-4.50
+[##############................]  47.8%  bin 54/113  x_center=-1.50
+[################..............]  53.1%  bin 60/113  x_center=1.50
+[##################............]  58.4%  bin 66/113  x_center=4.50
+[###################...........]  63.7%  bin 72/113  x_center=7.50
+[#####################.........]  69.0%  bin 78/113  x_center=10.50
+[######################........]  74.3%  bin 84/113  x_center=13.50
+[########################......]  79.6%  bin 90/113  x_center=16.50
+[#########################.....]  85.0%  bin 96/113  x_center=19.50
+[###########################...]  90.3%  bin 102/113  x_center=22.50
+[#############################.]  95.6%  bin 108/113  x_center=25.50
+[##############################] 100.0%  bin 113/113  x_center=28.00
+
+Done! Output written to box_size_outputs/box_44A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 45 Å -> box_size_outputs/box_45A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+45.0
+box_size_outputs
+22.5
+200
+box_size_outputs/box_45A.dat
+file8
+91125.0
+-50.0
+5.0
+111
+--- box_side=45.0 A  frames=200  x-bins=111 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   0.9%  bin 1/111  x_center=-27.50
+[##............................]   5.4%  bin 6/111  x_center=-25.00
+[###...........................]  10.8%  bin 12/111  x_center=-22.00
+[#####.........................]  16.2%  bin 18/111  x_center=-19.00
+[######........................]  21.6%  bin 24/111  x_center=-16.00
+[########......................]  27.0%  bin 30/111  x_center=-13.00
+[##########....................]  32.4%  bin 36/111  x_center=-10.00
+[###########...................]  37.8%  bin 42/111  x_center=-7.00
+[#############.................]  43.2%  bin 48/111  x_center=-4.00
+[###############...............]  48.6%  bin 54/111  x_center=-1.00
+[################..............]  54.1%  bin 60/111  x_center=2.00
+[##################............]  59.5%  bin 66/111  x_center=5.00
+[###################...........]  64.9%  bin 72/111  x_center=8.00
+[#####################.........]  70.3%  bin 78/111  x_center=11.00
+[#######################.......]  75.7%  bin 84/111  x_center=14.00
+[########################......]  81.1%  bin 90/111  x_center=17.00
+[##########################....]  86.5%  bin 96/111  x_center=20.00
+[############################..]  91.9%  bin 102/111  x_center=23.00
+[#############################.]  97.3%  bin 108/111  x_center=26.00
+[##############################] 100.0%  bin 111/111  x_center=27.50
+
+Done! Output written to box_size_outputs/box_45A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 46 Å -> box_size_outputs/box_46A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+46.0
+box_size_outputs
+23.0
+200
+box_size_outputs/box_46A.dat
+file8
+97336.0
+-50.0
+4.0
+109
+--- box_side=46.0 A  frames=200  x-bins=109 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   0.9%  bin 1/109  x_center=-27.00
+[##............................]   5.5%  bin 6/109  x_center=-24.50
+[###...........................]  11.0%  bin 12/109  x_center=-21.50
+[#####.........................]  16.5%  bin 18/109  x_center=-18.50
+[#######.......................]  22.0%  bin 24/109  x_center=-15.50
+[########......................]  27.5%  bin 30/109  x_center=-12.50
+[##########....................]  33.0%  bin 36/109  x_center=-9.50
+[############..................]  38.5%  bin 42/109  x_center=-6.50
+[#############.................]  44.0%  bin 48/109  x_center=-3.50
+[###############...............]  49.5%  bin 54/109  x_center=-0.50
+[#################.............]  55.0%  bin 60/109  x_center=2.50
+[##################............]  60.6%  bin 66/109  x_center=5.50
+[####################..........]  66.1%  bin 72/109  x_center=8.50
+[#####################.........]  71.6%  bin 78/109  x_center=11.50
+[#######################.......]  77.1%  bin 84/109  x_center=14.50
+[#########################.....]  82.6%  bin 90/109  x_center=17.50
+[##########################....]  88.1%  bin 96/109  x_center=20.50
+[############################..]  93.6%  bin 102/109  x_center=23.50
+[##############################]  99.1%  bin 108/109  x_center=26.50
+[##############################] 100.0%  bin 109/109  x_center=27.00
+
+Done! Output written to box_size_outputs/box_46A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 47 Å -> box_size_outputs/box_47A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+47.0
+box_size_outputs
+23.5
+200
+box_size_outputs/box_47A.dat
+file8
+103823.0
+-50.0
+3.0
+107
+--- box_side=47.0 A  frames=200  x-bins=107 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   0.9%  bin 1/107  x_center=-26.50
+[##............................]   5.6%  bin 6/107  x_center=-24.00
+[###...........................]  11.2%  bin 12/107  x_center=-21.00
+[#####.........................]  16.8%  bin 18/107  x_center=-18.00
+[#######.......................]  22.4%  bin 24/107  x_center=-15.00
+[########......................]  28.0%  bin 30/107  x_center=-12.00
+[##########....................]  33.6%  bin 36/107  x_center=-9.00
+[############..................]  39.3%  bin 42/107  x_center=-6.00
+[#############.................]  44.9%  bin 48/107  x_center=-3.00
+[###############...............]  50.5%  bin 54/107  x_center=0.00
+[#################.............]  56.1%  bin 60/107  x_center=3.00
+[###################...........]  61.7%  bin 66/107  x_center=6.00
+[####################..........]  67.3%  bin 72/107  x_center=9.00
+[######################........]  72.9%  bin 78/107  x_center=12.00
+[########################......]  78.5%  bin 84/107  x_center=15.00
+[#########################.....]  84.1%  bin 90/107  x_center=18.00
+[###########################...]  89.7%  bin 96/107  x_center=21.00
+[#############################.]  95.3%  bin 102/107  x_center=24.00
+[##############################] 100.0%  bin 107/107  x_center=26.50
+
+Done! Output written to box_size_outputs/box_47A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 48 Å -> box_size_outputs/box_48A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+48.0
+box_size_outputs
+24.0
+200
+box_size_outputs/box_48A.dat
+file8
+110592.0
+-50.0
+2.0
+105
+--- box_side=48.0 A  frames=200  x-bins=105 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   1.0%  bin 1/105  x_center=-26.00
+[##............................]   5.7%  bin 6/105  x_center=-23.50
+[###...........................]  11.4%  bin 12/105  x_center=-20.50
+[#####.........................]  17.1%  bin 18/105  x_center=-17.50
+[#######.......................]  22.9%  bin 24/105  x_center=-14.50
+[#########.....................]  28.6%  bin 30/105  x_center=-11.50
+[##########....................]  34.3%  bin 36/105  x_center=-8.50
+[############..................]  40.0%  bin 42/105  x_center=-5.50
+[##############................]  45.7%  bin 48/105  x_center=-2.50
+[###############...............]  51.4%  bin 54/105  x_center=0.50
+[#################.............]  57.1%  bin 60/105  x_center=3.50
+[###################...........]  62.9%  bin 66/105  x_center=6.50
+[#####################.........]  68.6%  bin 72/105  x_center=9.50
+[######################........]  74.3%  bin 78/105  x_center=12.50
+[########################......]  80.0%  bin 84/105  x_center=15.50
+[##########################....]  85.7%  bin 90/105  x_center=18.50
+[###########################...]  91.4%  bin 96/105  x_center=21.50
+[#############################.]  97.1%  bin 102/105  x_center=24.50
+[##############################] 100.0%  bin 105/105  x_center=26.00
+
+Done! Output written to box_size_outputs/box_48A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 49 Å -> box_size_outputs/box_49A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+49.0
+box_size_outputs
+24.5
+200
+box_size_outputs/box_49A.dat
+file8
+117649.0
+-50.0
+1.0
+103
+--- box_side=49.0 A  frames=200  x-bins=103 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   1.0%  bin 1/103  x_center=-25.50
+[##............................]   5.8%  bin 6/103  x_center=-23.00
+[###...........................]  11.7%  bin 12/103  x_center=-20.00
+[#####.........................]  17.5%  bin 18/103  x_center=-17.00
+[#######.......................]  23.3%  bin 24/103  x_center=-14.00
+[#########.....................]  29.1%  bin 30/103  x_center=-11.00
+[##########....................]  35.0%  bin 36/103  x_center=-8.00
+[############..................]  40.8%  bin 42/103  x_center=-5.00
+[##############................]  46.6%  bin 48/103  x_center=-2.00
+[################..............]  52.4%  bin 54/103  x_center=1.00
+[#################.............]  58.3%  bin 60/103  x_center=4.00
+[###################...........]  64.1%  bin 66/103  x_center=7.00
+[#####################.........]  69.9%  bin 72/103  x_center=10.00
+[#######################.......]  75.7%  bin 78/103  x_center=13.00
+[########################......]  81.6%  bin 84/103  x_center=16.00
+[##########################....]  87.4%  bin 90/103  x_center=19.00
+[############################..]  93.2%  bin 96/103  x_center=22.00
+[##############################]  99.0%  bin 102/103  x_center=25.00
+[##############################] 100.0%  bin 103/103  x_center=25.50
+
+Done! Output written to box_size_outputs/box_49A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+=== box side 50 Å -> box_size_outputs/box_50A.dat ===
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) http://www.ks.uiuc.edu/Research/vmd/                         
+Info) Email questions and bug reports to vmd@ks.uiuc.edu           
+Info) Please include this reference in published work using VMD:   
+Info)    Humphrey, W., Dalke, A. and Schulten, K., `VMD - Visual   
+Info)    Molecular Dynamics', J. Molec. Graphics 1996, 14.1, 33-38.
+Info) -------------------------------------------------------------
+Info) Multithreading available, 8 CPUs, ISA dispatch enabled.
+Info) Dynamically loaded 1 plugins in directory:
+Info) /Users/mmaslowski/Desktop/VMD.app/Contents/vmd/plugins/MACOSXARM64/molfile
+Info) Using plugin psf for structure file lamina.psf
+psfplugin) WARNING: no dihedrals defined in PSF file.
+psfplugin) WARNING: no impropers defined in PSF file.
+psfplugin) no cross-terms defined in PSF file.
+Info) Analyzing structure ...
+Info)    Atoms: 6942
+Info)    Bonds: 4628
+Info)    Angles: 2314  Dihedrals: 0  Impropers: 0  Cross-terms: 0
+Info)    Bondtypes: 0  Angletypes: 0  Dihedraltypes: 0  Impropertypes: 0
+Info)    Residues: 2314
+Info)    Waters: 2314
+Info)    Segments: 1
+Info)    Fragments: 2314   Protein: 0   Nucleic: 0
+0
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
+Info) Using plugin dcd for coordinates from file MD-Cycle-01.dcd
+Info) Finished with coordinate file MD-Cycle-01.dcd.
+0
+50.0
+box_size_outputs
+25.0
+200
+box_size_outputs/box_50A.dat
+file8
+125000.0
+-50.0
+0.0
+101
+--- box_side=50.0 A  frames=200  x-bins=101 (step 0.5 A; inner loop = all frames per bin) ---
+0
+[..............................]   1.0%  bin 1/101  x_center=-25.00
+[##............................]   5.9%  bin 6/101  x_center=-22.50
+[####..........................]  11.9%  bin 12/101  x_center=-19.50
+[#####.........................]  17.8%  bin 18/101  x_center=-16.50
+[#######.......................]  23.8%  bin 24/101  x_center=-13.50
+[#########.....................]  29.7%  bin 30/101  x_center=-10.50
+[###########...................]  35.6%  bin 36/101  x_center=-7.50
+[############..................]  41.6%  bin 42/101  x_center=-4.50
+[##############................]  47.5%  bin 48/101  x_center=-1.50
+[################..............]  53.5%  bin 54/101  x_center=1.50
+[##################............]  59.4%  bin 60/101  x_center=4.50
+[####################..........]  65.3%  bin 66/101  x_center=7.50
+[#####################.........]  71.3%  bin 72/101  x_center=10.50
+[#######################.......]  77.2%  bin 78/101  x_center=13.50
+[#########################.....]  83.2%  bin 84/101  x_center=16.50
+[###########################...]  89.1%  bin 90/101  x_center=19.50
+[#############################.]  95.0%  bin 96/101  x_center=22.50
+[##############################] 100.0%  bin 101/101  x_center=25.00
+
+Done! Output written to box_size_outputs/box_50A.dat
+Info) VMD for MACOSXARM64, version 1.9.4a57 (April 27, 2022)
+Info) Exiting normally.
+All runs finished. Dat files in box_size_outputs/
+Error in read.table(path, header = FALSE, comment.char = "#") : 
+  no lines available in input
+Calls: do.call -> lapply -> FUN -> read.table
+Execution halted
