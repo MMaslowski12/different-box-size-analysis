@@ -91,6 +91,35 @@ while {$x_min <= $x_max_start} {
 
     puts $outfile [format "%.2f  %.4f  %.6f" $x_center $avg_atoms $density]
 
+    if {$center_only} {
+        set nblk 10
+        set base [expr {$nframes / $nblk}]
+        set rem [expr {$nframes % $nblk}]
+        set f0 0
+        set parts {}
+        for {set b 0} {$b < $nblk} {incr b} {
+            if {$b < $rem} {
+                set sz [expr {$base + 1}]
+            } else {
+                set sz $base
+            }
+            if {$sz < 1} {
+                lappend parts [format "%.6f" 0.0]
+                continue
+            }
+            set ssum 0.0
+            set f1 [expr {$f0 + $sz - 1}]
+            for {set f $f0} {$f <= $f1} {incr f} {
+                set ssum [expr {$ssum + double([lindex $atoms_in_box $f])}]
+            }
+            set blkd [expr {($ssum / double($sz)) / $volume}]
+            lappend parts [format "%.6f" $blkd]
+            set f0 [expr {$f0 + $sz}]
+        }
+        puts $outfile [format "# n_frames %d" $nframes]
+        puts $outfile [format "# block_densities_10 %s" [join $parts " "]]
+    }
+
     # Text progress on stderr every ~5% or every 5 bins (whichever is coarser)
     set pct [expr {100.0 * $ibin / double($n_bins)}]
     set step5 [expr {max(1, int(ceil($n_bins / 20.0)))}]

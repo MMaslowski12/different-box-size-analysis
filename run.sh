@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# VMD (15 Å, center sample) in SIM_DIR, then print center density (molec/Å³) to stdout.
-# Optional: export SIM_PSF, SIM_DCD to override file names; export VMD=/path/to/vmd
+# VMD 15 Å center in SIM_DIR, then: line1 = all-frames mean density, line2 = 10 block means (molec/Å³).
+# Optional: export SIM_PSF, SIM_DCD, VMD=/path/to/vmd; use center_density.py --total-only for one line.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 : "${1:?Usage: $0 <simulation_directory>}"
