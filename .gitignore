@@ -4,5 +4,6 @@ __pycache__/
 Rplots.pdf
 box_*.dat
 box_size_outputs/
+run_input/
 pipeline_run.log
 density_*.png
