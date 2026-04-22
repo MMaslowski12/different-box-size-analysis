@@ -36,6 +36,49 @@ def center_density_from_dat(dat_path):
     return best_d, blocks if blocks and len(blocks) == 10 else None
 
 
+def write_block_plot(total, blocks, out_path):
+    """Save bar + red mean line for the 10 time-block center densities."""
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    x = list(range(1, 11))
+    fig, ax = plt.subplots(figsize=(7.0, 4.25), dpi=150)
+    fig.patch.set_facecolor("#fafafa")
+    ax.set_facecolor("#f6f6f6")
+    ax.bar(
+        x,
+        blocks,
+        color="#3d7fbf",
+        edgecolor="white",
+        linewidth=0.6,
+        width=0.78,
+        zorder=2,
+    )
+    ax.axhline(
+        float(total),
+        color="#c0392b",
+        linewidth=2.2,
+        zorder=3,
+        label="All-frames mean",
+    )
+    all_y = list(blocks) + [float(total)]
+    ypad = 0.12 * (max(all_y) - min(all_y) + 1e-12)
+    ax.set_ylim(min(all_y) - ypad, max(all_y) + ypad)
+    ax.set_xlabel("Time block (1 = start, 10 = end)")
+    ax.set_ylabel("Density (molec/Å³)")
+    ax.set_xticks(x)
+    ax.grid(True, axis="y", color="#d8d8d8", linewidth=0.6, zorder=0, linestyle="--", alpha=0.85)
+    ax.set_axisbelow(True)
+    ax.legend(frameon=True, loc="best", facecolor="white", edgecolor="#cccccc", framealpha=0.95)
+    ax.set_title("15 Å center box: block means vs. full average")
+    fig.tight_layout()
+    out_path = pathlib.Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(str(out_path), bbox_inches="tight", dpi=150, facecolor=fig.get_facecolor())
+    plt.close(fig)
+
+
 def main():
     """Print total and optional 10 block densities; return exit status."""
     p = argparse.ArgumentParser(
@@ -57,6 +100,17 @@ def main():
         action="store_true",
         help="print only the all-frames average (one number).",
     )
+    p.add_argument(
+        "--plot",
+        action="store_true",
+        help="save block_densities.png in sim_dir (10 bars + all-frames mean as red line).",
+    )
+    p.add_argument(
+        "--plot-to",
+        type=pathlib.Path,
+        default=None,
+        help="path for --plot (default: <sim_dir>/block_densities.png).",
+    )
     args = p.parse_args()
     sim = args.sim_dir.resolve()
     if not sim.is_dir():
@@ -74,6 +128,20 @@ def main():
     print(f"{total:.6f}")
     if blocks is not None:
         print(" ".join(f"{b:.6f}" for b in blocks))
+    if args.plot:
+        if blocks is None:
+            print("no block_densities_10 in .dat; cannot --plot", file=sys.stderr)
+            return 1
+        out = (args.plot_to or (sim / "block_densities.png")).resolve()
+        try:
+            write_block_plot(total, blocks, out)
+        except ImportError as e:
+            print("matplotlib not installed:", e, file=sys.stderr)
+            return 1
+        except OSError as e:
+            print("plot save failed:", e, file=sys.stderr)
+            return 1
+        print(str(out), file=sys.stderr)
     return 0
 
 
