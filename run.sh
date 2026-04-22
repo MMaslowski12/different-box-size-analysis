@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Copy one .psf and one .dcd from a folder into run_input/ here, run VMD, then print
-# line1 = all-frames mean density, line2 = 10 block means; save block_densities.png.
+# line1 = all-frames mean density, line2 = 10 block means; save block_densities.png + block_densities_pct.png.
 # Usage: $0 <folder_with_one_psf_and_one_dcd>
 # Optional: export VMD=/path/to/vmd. Use .venv/bin/python3 if present (needs matplotlib).
 set -euo pipefail

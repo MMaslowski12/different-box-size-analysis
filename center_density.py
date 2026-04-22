@@ -79,6 +79,54 @@ def write_block_plot(total, blocks, out_path):
     plt.close(fig)
 
 
+def write_block_plot_pct(total, blocks, out_path):
+    """Save block means as % of all-frames mean; red line at 100%."""
+    import matplotlib
+
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    t = float(total)
+    if abs(t) < 1e-30:
+        raise ValueError("all-frames mean is ~0; cannot plot % of average")
+    pct = [100.0 * float(b) / t for b in blocks]
+    x = list(range(1, 11))
+    fig, ax = plt.subplots(figsize=(7.0, 4.25), dpi=150)
+    fig.patch.set_facecolor("#fafafa")
+    ax.set_facecolor("#f6f6f6")
+    ax.bar(
+        x,
+        pct,
+        color="#2d8a6e",
+        edgecolor="white",
+        linewidth=0.6,
+        width=0.78,
+        zorder=2,
+    )
+    ax.axhline(
+        100.0,
+        color="#c0392b",
+        linewidth=2.2,
+        zorder=3,
+        label="All-frames mean (100%)",
+    )
+    all_y = pct + [100.0]
+    ypad = 0.12 * (max(all_y) - min(all_y) + 1e-12)
+    ax.set_ylim(min(all_y) - ypad, max(all_y) + ypad)
+    ax.set_xlabel("Time block (1 = start, 10 = end)")
+    ax.set_ylabel("% of all-frames mean")
+    ax.set_xticks(x)
+    ax.grid(True, axis="y", color="#d8d8d8", linewidth=0.6, zorder=0, linestyle="--", alpha=0.85)
+    ax.set_axisbelow(True)
+    ax.legend(frameon=True, loc="best", facecolor="white", edgecolor="#cccccc", framealpha=0.95)
+    ax.set_title("15 Å center box: block means as % of full average")
+    fig.tight_layout()
+    out_path = pathlib.Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(str(out_path), bbox_inches="tight", dpi=150, facecolor=fig.get_facecolor())
+    plt.close(fig)
+
+
 def main():
     """Print total and optional 10 block densities; return exit status."""
     p = argparse.ArgumentParser(
@@ -103,13 +151,13 @@ def main():
     p.add_argument(
         "--plot",
         action="store_true",
-        help="save block_densities.png in sim_dir (10 bars + all-frames mean as red line).",
+        help="save block_densities.png and block_densities_pct.png (bars + red line; %% of mean).",
     )
     p.add_argument(
         "--plot-to",
         type=pathlib.Path,
         default=None,
-        help="path for --plot (default: <sim_dir>/block_densities.png).",
+        help="primary PNG for --plot (default: <sim_dir>/block_densities.png); _pct sibling for %% plot.",
     )
     args = p.parse_args()
     sim = args.sim_dir.resolve()
@@ -133,15 +181,21 @@ def main():
             print("no block_densities_10 in .dat; cannot --plot", file=sys.stderr)
             return 1
         out = (args.plot_to or (sim / "block_densities.png")).resolve()
+        out_pct = out.with_name(out.stem + "_pct" + out.suffix)
         try:
             write_block_plot(total, blocks, out)
+            write_block_plot_pct(total, blocks, out_pct)
         except ImportError as e:
             print("matplotlib not installed:", e, file=sys.stderr)
             return 1
         except OSError as e:
             print("plot save failed:", e, file=sys.stderr)
             return 1
+        except ValueError as e:
+            print(e, file=sys.stderr)
+            return 1
         print(str(out), file=sys.stderr)
+        print(str(out_pct), file=sys.stderr)
     return 0
 
 
