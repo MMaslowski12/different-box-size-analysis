@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+# Analyze one input folder and write one output folder.
+# Usage: ./analyze_folder <input_folder_with_one_psf_and_one_dcd> [output_folder] [equil_skip]
+set -euo pipefail
+shopt -s nullglob
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+if [[ -x "$ROOT/.venv/bin/python3" ]]; then
+  PY="$ROOT/.venv/bin/python3"
+else
+  PY=python3
+fi
+: "${1:?Usage: ./analyze_folder <input_folder_with_one_psf_and_one_dcd> [output_folder] [equil_skip]}"
+SRC="$(cd "$1" && pwd)"
+src_name="$(basename "$SRC")"
+if [[ $# -ge 2 ]]; then
+  OUT="$(cd "$(dirname "$2")" && pwd)/$(basename "$2")"
+else
+  short="${src_name#input_}"
+  OUT="$ROOT/output_${short}"
+fi
+EQUIL_SKIP="${3:-0}"
+DESKTOP_VMD="$HOME/Desktop/VMD.app/Contents/Resources/VMD.app/Contents/MacOS/VMD"
+if [[ -n "${VMD:-}" ]]; then
+  VMD_BIN="$VMD"
+elif [[ -x "$HOME/vmd" ]]; then
+  VMD_BIN="$HOME/vmd"
+elif [[ -x "$DESKTOP_VMD" ]]; then
+  VMD_BIN="$DESKTOP_VMD"
+else
+  echo "No VMD: set VMD=, or put ~/vmd, or install VMD.app on Desktop." >&2
+  exit 1
+fi
+psfs=("$SRC"/*.psf)
+dcds=("$SRC"/*.dcd)
+if [[ ${#psfs[@]} -ne 1 || ${#dcds[@]} -ne 1 ]]; then
+  echo "Need exactly one .psf and one .dcd in: $SRC" >&2
+  echo "  found ${#psfs[@]} .psf, ${#dcds[@]} .dcd" >&2
+  exit 1
+fi
+mkdir -p "$OUT"
+rm -f "$OUT"/*
+cp -f "${psfs[0]}" "$OUT/lamina.psf"
+cp -f "${dcds[0]}" "$OUT/MD-Cycle-01.dcd"
+( cd "$OUT" && "$VMD_BIN" -dispdev text -eofexit -e "$SCRIPT_DIR/analyze_density.tcl" -args 15 . center </dev/null ) >&2
+"$PY" "$SCRIPT_DIR/analyze_folder_metrics.py" "$OUT" --plot --equil-skip "$EQUIL_SKIP"
+rm -f "$OUT/lamina.psf" "$OUT/MD-Cycle-01.dcd" "$OUT/box_15A_frames.dat" "$OUT/block_densities_pct.png"

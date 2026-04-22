@@ -2,9 +2,11 @@
 .venv/
 __pycache__/
 *.dcd
+input_*/
+output_*/
+output_comparison/
 Rplots.pdf
 box_*.dat
 box_size_outputs/
-run_input/
 pipeline_run.log
 density_*.png

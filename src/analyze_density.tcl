@@ -92,6 +92,14 @@ while {$x_min <= $x_max_start} {
     puts $outfile [format "%.2f  %.4f  %.6f" $x_center $avg_atoms $density]
 
     if {$center_only} {
+        set frame_outname [file join $outdir [format "box_%.0fA_frames.dat" $box_side]]
+        set frame_out [open $frame_outname "w"]
+        puts $frame_out "# frame_index  density(molec/A^3)"
+        for {set f 0} {$f < $nframes} {incr f} {
+            set fd [expr {double([lindex $atoms_in_box $f]) / $volume}]
+            puts $frame_out [format "%d %.8f" $f $fd]
+        }
+        close $frame_out
         set nblk 10
         set base [expr {$nframes / $nblk}]
         set rem [expr {$nframes % $nblk}]
