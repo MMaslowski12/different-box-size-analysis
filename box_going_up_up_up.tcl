@@ -1,11 +1,22 @@
 #####################################################
-# VMD Script: Sliding Box Density Along X-axis     #
-# Usage: vmd -dispdev text -e box_going_up_up_up.tcl -args <box_A> [outdir]
+# VMD: sliding / center-only cubic water density.   #
+# vmd -e ... -args <box_A> <outdir> [center]        #
+#   center: one bin with x centered at 0 (fast).  #
+# Optional env: SIM_PSF, SIM_DCD (default lamina, MD-Cycle-01)
 #####################################################
 
-# 1) Load trajectory
-mol new "lamina.psf" type psf
-mol addfile "MD-Cycle-01.dcd" type dcd waitfor all
+if {[info exists env(SIM_PSF)]} {
+    set psf_name $env(SIM_PSF)
+} else {
+    set psf_name "lamina.psf"
+}
+if {[info exists env(SIM_DCD)]} {
+    set dcd_name $env(SIM_DCD)
+} else {
+    set dcd_name "MD-Cycle-01.dcd"
+}
+mol new $psf_name type psf
+mol addfile $dcd_name type dcd waitfor all
 
 # 2) Box side (Å) and output directory from argv
 if {[llength $argv] >= 1} {
@@ -18,6 +29,11 @@ if {[llength $argv] >= 2} {
 } else {
     set outdir "."
 }
+if {[llength $argv] >= 3 && [lindex $argv 2] eq "center"} {
+    set center_only 1
+} else {
+    set center_only 0
+}
 file mkdir $outdir
 
 set half_side [expr {$box_side / 2.0}]
@@ -29,12 +45,17 @@ puts $outfile "# x_center  avg_water_oxygens  density(molec/A^3)"
 
 set volume [expr {$box_side * $box_side * $box_side}]
 
-# Box is 100 A centered at 0; last valid start: +50 - box_side
-set x_min -50.0
-set x_max_start [expr {50.0 - $box_side}]
-# Bins: x_min = -50, -49.5, ... step 0.5 A
-set n_bins [expr {int(floor(($x_max_start + 50.0) / 0.5 + 1.0e-9)) + 1}]
-puts stderr [format {--- box_side=%.1f A  frames=%d  x-bins=%d (step 0.5 A; inner loop = all frames per bin) ---} $box_side $nframes $n_bins]
+if {$center_only} {
+    set x_min [expr {-$half_side}]
+    set x_max_start [expr {-$half_side}]
+    set n_bins 1
+    puts stderr [format {--- CENTER-ONLY: box=%.1f A  frames=%d  (x=0) ---} $box_side $nframes]
+} else {
+    set x_min -50.0
+    set x_max_start [expr {50.0 - $box_side}]
+    set n_bins [expr {int(floor(($x_max_start + 50.0) / 0.5 + 1.0e-9)) + 1}]
+    puts stderr [format {--- box_side=%.1f A  frames=%d  x-bins=%d (step 0.5 A) ---} $box_side $nframes $n_bins]
+}
 flush stderr
 
 set ibin 0

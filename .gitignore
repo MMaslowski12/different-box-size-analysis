@@ -1,1 +1,8 @@
 .DS_Store
+__pycache__/
+*.dcd
+Rplots.pdf
+box_*.dat
+box_size_outputs/
+pipeline_run.log
+density_*.png
